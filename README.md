@@ -22,7 +22,6 @@ Folder ini berisi **frontend chatbot berbasis mobile** yang dikembangkan menggun
 Aplikasi ini berfungsi sebagai:
 - Antarmuka pengguna (mahasiswa)
 - Pengelola jawaban chatbot berdasarkan tag hasil prediksi
-- Penampil informasi akademik, layanan kampus, dan fasilitas universitas
 - Pengelola logika threshold confidence untuk menentukan jawaban yang ditampilkan
 
 ---
